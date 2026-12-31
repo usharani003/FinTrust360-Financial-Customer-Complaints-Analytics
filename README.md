@@ -53,7 +53,7 @@ This capstone project delivers an end-to-end customer complaint and SLA response
 <br>
 
 ### 1. Sample SQL Analysis Output (Timely Response Percentage by Company)
-![Query 7 - Timely Response Rate](ScreenShots/sql/07_timely_response_rate.png)
+![Query 7 - Timely Response Rate](ScreenShots/07_timely_response_rate.png)
 
 
 </details>
